@@ -1,0 +1,32 @@
+# Terraform working files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files that hold secrets or personal values
+secrets.tfvars
+*.secret.tfvars
+*.auto.tfvars.local
+terraform.tfvars.local
+
+# Credentials and keys
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.env
+.env.*
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
