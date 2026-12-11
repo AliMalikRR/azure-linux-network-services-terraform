@@ -16,6 +16,7 @@ secrets.tfvars
 *.secret.tfvars
 *.auto.tfvars.local
 terraform.tfvars.local
+terraform.tfvars
 
 # Credentials and keys
 *.pem
