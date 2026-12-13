@@ -9,11 +9,11 @@ terraform {
   }
 
   backend "azurerm" {
-    resource_group_name = "rg-Monitoring-Prod"
+    resource_group_name  = "rg-Monitoring-Prod"
     storage_account_name = "sttfstateamalik001"
-    container_name = "tfstate-2"
-    key = "tfstate-2"
-    use_azuread_auth = true
+    container_name       = "tfstate-2"
+    key                  = "tfstate-2"
+    use_azuread_auth     = true
   }
 }
 
