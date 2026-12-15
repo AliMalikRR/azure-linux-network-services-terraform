@@ -1,11 +1,11 @@
 // RG
 resource "azurerm_resource_group" "rg_networking" {
-  name     = var.rg_test_name
+  name     = "networking-rg"
   location = var.main_region
 }
 
 // RG
 resource "azurerm_resource_group" "rg_compute" {
-  name     = "RG-Compute"
+  name     = "compute-rg"
   location = var.main_region
 }
