@@ -43,6 +43,8 @@ resource "azurerm_linux_virtual_machine" "router" {
     storage_account_type = "Standard_LRS"
   }
 
+  custom_data = filebase64("${path.module}/cloud-init-router.yaml")
+
   source_image_reference {
     publisher = "Canonical"
     offer     = "0001-com-ubuntu-server-jammy"
