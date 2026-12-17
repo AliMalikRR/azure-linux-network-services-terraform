@@ -1,0 +1,1 @@
+admin_ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA+CXayMAB89qZQRkPx3WBtesEChmBGShrrR2bgtRyVJ linux-network-services"
