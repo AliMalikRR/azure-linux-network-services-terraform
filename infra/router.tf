@@ -27,7 +27,7 @@ resource "azurerm_linux_virtual_machine" "router" {
   name                            = "vm-router"
   location                        = var.location
   resource_group_name             = azurerm_resource_group.rg_hub.name
-  size                            = "Standard_B1s"
+  size                            = "Standard_F1as_v7"
   admin_username                  = var.admin_username
   disable_password_authentication = true
   network_interface_ids           = [azurerm_network_interface.router.id]
