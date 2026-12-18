@@ -13,3 +13,8 @@ variable "admin_ssh_public_key" {
   description = "SSH public key for logging in to the Linux VMs."
   type        = string
 }
+
+variable "my_ip" {
+  description = "My IP in cidr form to allow SSH connection over the public internet to the router"
+  type = string
+}
