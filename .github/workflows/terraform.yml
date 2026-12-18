@@ -8,6 +8,9 @@ on:
       - ".github/workflows/terraform.yml"
   workflow_dispatch:
 
+    env:
+  TF_VAR_my_ip: ${{ vars.MY_IP }}
+
 permissions:
   id-token: write
   contents: read

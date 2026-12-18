@@ -16,5 +16,5 @@ variable "admin_ssh_public_key" {
 
 variable "my_ip" {
   description = "My IP in cidr form to allow SSH connection over the public internet to the router"
-  type = string
+  type        = string
 }
